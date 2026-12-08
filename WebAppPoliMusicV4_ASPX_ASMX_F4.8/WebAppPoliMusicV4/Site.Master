@@ -1,0 +1,23 @@
+<%@ Master Language="C#" %>
+<!DOCTYPE html>
+<html lang="es">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%: Page.Title %> | PoliMusic Julián Camacho</title>
+    <link runat="server" href="~/Content/Site.css" rel="stylesheet" />
+</head>
+<body>
+    <header class="site-header">
+        <nav class="container navigation" aria-label="Menú principal">
+            <a class="brand" runat="server" href="~/">PoliMusic Julián Camacho</a>
+            <a class="active" runat="server" href="~/Song.aspx" aria-current="page">Song</a>
+        </nav>
+    </header>
+    <form runat="server" class="container">
+        <main>
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </main>
+    </form>
+</body>
+</html>
