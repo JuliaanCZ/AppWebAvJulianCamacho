@@ -1,0 +1,4 @@
+@host = http://localhost:5289
+
+GET {{host}}/api/songs
+Accept: application/json
